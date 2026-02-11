@@ -1,0 +1,60 @@
+@use "../../styles/variables" as *;
+
+.root {
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 40;
+    background-color: $color-white;
+}
+
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: $spacing-3xl;
+}
+
+.logoContainer {
+    display: flex;
+    align-items: center;
+    gap: $spacing-lg;
+}
+
+.logoIcon {
+    width: 46px;
+    height: 46px;
+}
+
+.logoText {
+    font-family: $font-poppins;
+    font-size: $font-size-xl;
+    font-weight: $font-weight-semibold;
+    color: $color-black;
+    margin: 0;
+}
+
+.menuButton {
+    display: flex;
+    flex-direction: column;
+    gap: 11.16px;
+    width: 32px;
+    height: 32px;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+
+    &:hover {
+        opacity: 0.8;
+    }
+}
+
+.menuLine {
+    width: 32px;
+    height: 2px;
+    background-color: $color-gray-dark;
+    border-radius: 1px;
+}

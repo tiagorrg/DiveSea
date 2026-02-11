@@ -1,0 +1,96 @@
+
+@use "../../styles/variables" as *;
+
+.mainWrapper {
+    background-color: $color-gray-light;
+    display: flex;
+    flex-direction: column;
+    padding: 70px 0;
+    justify-content: center;
+    gap: 70px;
+    width: 100%;
+    opacity: 0;
+    margin-top: 145px;
+
+    .mostPopular {
+        align-items: center;
+        color: $color-gray-medium;
+        display: flex;
+        font-family: $font-poppins;
+        font-size: 46px;
+        font-weight: $font-weight-semibold;
+        height: 48px;
+        justify-content: center;
+        line-height: 48px;
+        text-align: center;
+
+        flex: 1;
+        overflow: hidden;
+    }
+
+    .scrollContainer {
+        display: flex;
+        gap: 16px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        position: relative;
+        box-shadow: 38px 12px 60px 0px #c6c6c699;
+
+        .scrollContent {
+            padding: 0 10px;
+            display: flex;
+            gap: 2rem;
+            height: 100%;
+            width: max-content;
+        }
+    }
+
+    .item {
+        align-items: flex-start;
+        align-self: center;
+        display: inline-flex;
+        gap: 40px;
+        position: relative;
+        flex: 0 0 auto;
+        width: 281px;
+    }
+
+    .navigator {
+        align-self: center;
+    }
+}
+
+@media (max-width: 1024px) {
+    .mainWrapper {
+        padding: 40px 0;
+        gap: 50px;
+        padding: 50px 0;
+        margin-top: 104px;
+
+        .mostPopular {
+            font-size: 32px;
+            height: 36px;
+            line-height: 36px;
+        }
+
+        .scrollContainer {
+            gap: 8px;
+
+            .scrollContent {
+                gap: 1rem;
+            }
+        }
+
+        .item {
+            gap: 32px;
+            width: 210px;
+        }
+    }
+}
+
+@media (max-width: 375px) {
+    .mainWrapper {
+        margin-top: 0;
+    }
+}

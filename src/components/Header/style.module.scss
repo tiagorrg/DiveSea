@@ -1,0 +1,75 @@
+@use "../../styles/layouts/header";
+
+.menu {
+    padding-left: calc((18vw) / 3);
+    gap: 66px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    transition: all 0.3s ease;
+
+    &.scrolled {
+        background-color: #ffffff;
+        border-radius: 0 0 20px 20px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        padding-top: 17px;
+        padding-bottom: 17px;
+    }
+
+    &:not(.scrolled) {
+        margin-top: 46px;
+    }
+
+    .logo {
+        height: 53px;
+        width: 53px;
+    }
+
+    .navbar {
+        gap: 50px;
+    }
+
+    .navbarLink {
+        font-size: 18px;
+        font-weight: 500;
+    }
+
+    .navbarLink:hover {
+        color: rgba(0, 0, 0, 1);
+        font-weight: 700;
+    }
+}
+
+@media (max-width: 1024px) {
+    .menu {
+        padding-top: 32px;
+        padding-bottom: 32px;
+        gap: 40px;
+
+        &:not(.scrolled) {
+            margin-top: 0;
+        }
+
+        .logo {
+            height: 38px;
+            width: 38px;
+        }
+
+        .navbar {
+            gap: 32px;
+        }
+
+        .navbarLink {
+            font-size: 14px;
+            font-weight: 500;
+        }
+    }
+}
+
+@media (max-width: 375px) {
+    .menu {
+        display: none;
+    }
+}

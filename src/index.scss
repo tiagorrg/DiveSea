@@ -1,0 +1,14 @@
+@use './styles/variables' as *;
+@use './styles/mixins' as *;
+@use './styles/utils' as *;
+
+html, body, #root {
+  height: 100%;
+}
+
+
+body {
+  margin: 0;
+  background: $color-white;
+  font-family: $font-poppins;
+}

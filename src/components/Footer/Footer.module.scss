@@ -1,0 +1,135 @@
+
+@use "../../styles/variables" as *;
+
+.footerWrapper {
+    background: #141416;
+    padding: 88px 0 0;
+    width: 100%;
+
+    @media (max-width: 768px) {
+        padding: 40px 0 0;
+    }
+}
+
+.footerContainer {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 0 calc((100% - 1246px) / 2);
+
+    @media (max-width: 1600px) {
+        padding: 0 80px;
+    }
+
+    @media (max-width: 1024px) {
+        padding: 0 40px;
+    }
+
+    @media (max-width: 768px) {
+        padding: 0 24px;
+    }
+}
+
+.footerContent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+    @media (max-width: 1024px) {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 32px;
+    }
+}
+
+.logoSection {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logoIcon {
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+    .logoIcon {
+        width: 46px;
+        height: 46px;
+    }
+}
+
+.brandText {
+    color: $color-white;
+    font-family: $font-poppins;
+    font-size: 30px;
+    font-weight: $font-weight-semibold;
+    line-height: normal;
+    letter-spacing: 0px;
+    white-space: nowrap;
+}
+
+.navigationMenu {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+
+    @media (max-width: 1200px) {
+        gap: 32px;
+    }
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+}
+
+.navLink {
+    color: #B9B9B9;
+    font-family: 'Inter', -apple-system, Roboto, Helvetica, sans-serif;
+    font-size: 17.8286px;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0em;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    white-space: nowrap;
+
+    &:hover {
+        color: $color-white;
+    }
+}
+
+.dividerLine {
+    width: 100%;
+    height: 1px;
+    background: #818181;
+    opacity: 0.25;
+    margin-top: 90px;
+    margin-bottom: 56px;
+
+    @media (max-width: 1024px) {
+        margin-top: 48px;
+        margin-bottom: 32px;
+    }
+
+    @media (max-width: 768px) {
+        margin-top: 32px;
+        margin-bottom: 24px;
+    }
+}
+
+.copyrightText {
+    color: #999;
+    font-family: 'Inter', -apple-system, Roboto, Helvetica, sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 25px;
+    padding-bottom: 56px;
+
+    @media (max-width: 768px) {
+        padding-bottom: 32px;
+    }
+}

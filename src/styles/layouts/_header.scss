@@ -1,0 +1,21 @@
+.menu {
+    align-items: center;
+    display: flex;
+    position: relative;
+
+    .logo {
+        position: relative;
+    }
+
+    .navbar {
+        align-items: center;
+        display: inline-flex;
+        position: relative;
+    }
+
+    .navbarLink {
+        color: #5f5f5f;
+        font-family: "Inter-Medium", Helvetica;
+        text-decoration: none;
+    }
+}
